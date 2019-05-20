@@ -1,5 +1,15 @@
 # Vision
-TODO:
+
+**AirMate - Green, Clean and Smart Future**
+
+The first ever decentralized air quality platform where getting access to diverse high quality fastest growing data has never been this easy.
+
+**Our Mission**
+
+Starting with a focus and attention to the environment, AirMate will bring creative ideas with a solid platform linked with various eco friendly companies and individuals. Not only we took the advantage of blockchain innovation, but also attenuate the value of environment for improving the earth.
+
+Our goal is to provide hyperlocal open source air quality data and information by combining leading edge sensor technology, climate science and blockchain from the most trusted open source data not only locally but also internationally. Translating real-time data into environmental intelligence, AirMate transforms how we understand and manage our communities, cities, and industries to improve human and planetary health. We will set a new standard for computerized blockchain platform dependent on genuine esteem resources with nature and the Earth at the cutting edge.
+
 
 # Personas
 TODO:
