@@ -13,10 +13,10 @@ Our goal is to provide hyperlocal open source air quality data and information b
 
 # Personas
 
- - citizen: general user, wants to check what is the status of the project.
- - data sharing volunteer: one of the most important user, tech savvy, share sensor data, not only want to see the status also want to manage sensors, get revenue from the system of data sharing.
- - business manager: want to use air quality data in their companies, guarantee the trust. 
- - government ecology service employee: government use our system for preparing reports, government provide reports ecology manually, but using this platform they can use the shared data and minimize efforts.
+ - **citizen**: general user, wants to check what is the status of the project.
+ - **data sharing volunteer**: one of the most important user, tech savvy, share sensor data, not only want to see the status also want to manage sensors, get revenue from the system of data sharing.
+ - **business manager**: want to use air quality data in their companies, guarantee the trust. 
+ - **government ecology service employee**: government use our system for preparing reports, government provide reports ecology manually, but using this platform they can use the shared data and minimize efforts.
 
 # User stories
 | User story ID          | User story           | Issue link  |
