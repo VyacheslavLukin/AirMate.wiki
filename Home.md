@@ -20,6 +20,9 @@ Our goal is to provide hyperlocal open source air quality data and information b
 
 # Technology and Framework
 Comparison - [Vue.js vs Plotly Dash vs React](https://docs.google.com/document/d/1FVf5G68hp7ZIF5s7R_HsXwJTyoEuDDk5Hr8DJlm0mmQ/edit)
+
+React
+
 # Architecture
 Write something here.
 
@@ -27,7 +30,9 @@ Write something here.
 
 1. **Product Owner** - Vyacheslav Lukin
 2. **Product/Project Manager** - Ezio Thapaliya
-3. **Developers** - Evgenia Kivotova, Rishat Rizvanov, Yaroslav Yudinskikh, Dinar Salakhutdinov
+3. **Developers** 
+- Frontend - Evgenia Kivotova, Rishat Rizvanov, Yaroslav Yudinskikh (Not Strictly)
+- Backend - Dinar Salakhutdinov 
 
 
 # Meeting Notes
