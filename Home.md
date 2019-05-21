@@ -19,8 +19,7 @@ Our goal is to provide hyperlocal open source air quality data and information b
  - **government ecology service employee**: government use our system for preparing reports, government provide reports ecology manually, but using this platform they can use the shared data and minimize efforts.
 
 # Technology and Framework
-Write something here.
-
+Comparison - [Vue.js vs Plotly Dash vs React](https://docs.google.com/document/d/1FVf5G68hp7ZIF5s7R_HsXwJTyoEuDDk5Hr8DJlm0mmQ/edit)
 # Architecture
 Write something here.
 
