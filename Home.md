@@ -18,12 +18,24 @@ Our goal is to provide hyperlocal open source air quality data and information b
  - **business manager**: want to use air quality data in their companies, guarantee the trust. 
  - **government ecology service employee**: government use our system for preparing reports, government provide reports ecology manually, but using this platform they can use the shared data and minimize efforts.
 
+# Technology and Framework
+Write something here.
+
+# Architecture
+Write something here.
+
+# Meeting Notes
+
+First Meeting - 17th May Physically at 16:00
+Second Meeting - 20 May Remote at 13:00
+Third Meeting - 21 May at 16:00
+
 # User stories
 | User story ID          | User story           | Issue link  |
 | :--------------------: |--------------------| -----------:|
 | AUS-1 | As a citizen I want to check current situation of air quality to understand quality of air in place where I currently situated.| Link |
 | AUS-2 | As a citizen I want to have ability to filter data from stations and sensors based on sensor type so that I can get a quick view of the most interesting for me parameter. | Link |
-| AUS-3 | As a citizen I want to see generalised air quality indicator (AQI) that shows situation in my place with single number.| Link |
+| AUS-3 | As a citizen I want to see generalized air quality indicator (AQI) that shows situation in my place with single number.| Link |
 | AUS-4| As a citizen I want to see patterns of air quality status over time in order to plan my activity. | Link |
 | AUS-5 |As a [data sharing] volunteer I want to have a personal page where I can see my sensors and statistics on them. | Link |
 | AUS-6 | As a volunteer I want to have ability to register in the system to get access to personal page. | Link |
