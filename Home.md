@@ -24,11 +24,11 @@ Write something here.
 # Architecture
 Write something here.
 
-#Project Management
+# Project Management
 
-##Product Owner - Vyacheslav Lukin
-##Product/Project Manager - Ezio Thapaliya
-##Developer - Evgeniy Kivotova, Rihsat, Yarolsav Yudishkin
+## Product Owner - Vyacheslav Lukin
+## Product/Project Manager - Ezio Thapaliya
+## Developers - Evgenia Kivotova, Rihsat, Yaroslav Yudinskikh, Dinar Salakhutdinov
 
 
 # Meeting Notes
