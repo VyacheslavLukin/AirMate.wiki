@@ -11,7 +11,7 @@ Starting with a focus and attention to the environment, AirMate will bring creat
 Our goal is to provide hyperlocal open source air quality data and information by combining leading edge sensor technology, climate science and blockchain from the most trusted open source data not only locally but also internationally. Translating real-time data into environmental intelligence, AirMate transforms how we understand and manage our communities, cities, and industries to improve human and planetary health. We will set a new standard for computerized blockchain platform dependent on genuine esteem resources with nature and the Earth at the cutting edge.
 
 
-# Personas
+# Actors
 
  - **citizen**: general user, wants to check what is the status of the air quality from time to time.
  - **data sharing volunteer**: one of the most important user, tech savvy, share sensor data, not only want to see the status also want to manage sensors, get revenue from the system of data sharing.
@@ -23,6 +23,13 @@ Write something here.
 
 # Architecture
 Write something here.
+
+#Project Management
+
+##Product Owner - Vyacheslav Lukin
+##Product/Project Manager - Ezio Thapaliya
+##Developer - Evgeniy Kivotova, Rihsat, Yarolsav Yudishkin
+
 
 # Meeting Notes
 
