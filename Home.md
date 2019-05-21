@@ -26,9 +26,9 @@ Write something here.
 
 # Meeting Notes
 
-First Meeting - 17th May Physically at 16:00
-Second Meeting - 20 May Remote at 13:00
-Third Meeting - 21 May at 16:00
+- First Meeting - 17th May Physically at 16:00
+- Second Meeting - 20 May Remote at 13:00
+- Third Meeting - 21 May at 16:00
 
 # User stories
 | User story ID          | User story           | Issue link  |
