@@ -41,6 +41,19 @@ Write something here.
 - Second Meeting - 20 May Remote at 13:00
 - Third Meeting - 21 May at 16:00
 
+# Problems and Solutions
+
+Quick fix for AirMate with an empty page.
+1. Comment out minimax_watchdog part in docker-compose.yml
+2. Edit data_layer/.env. 
+
+BIGCHAIN_URL=http://<name_of_your_bigchain_db_container>:9984
+
+The same name as in step 6
+In my case 
+
+BIGCHAIN_URL=http://bigchaindb_bigchaindb_1:9984
+
 # User stories
 | User story ID          | User story           | Issue link  |
 | :--------------------: |--------------------| -----------:|
