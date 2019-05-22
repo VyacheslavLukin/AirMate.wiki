@@ -47,7 +47,7 @@ Quick fix for AirMate with an empty page.
 1. Comment out minimax_watchdog part in docker-compose.yml
 2. Edit data_layer/.env. 
 
-BIGCHAIN_URL=http://<name_of_your_bigchain_db_container>:9984
+BIGCHAIN_URL = `http://<name_of_your_bigchain_db_container>:9984`
 
 The same name as in step 6
 In my case 
