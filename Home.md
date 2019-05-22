@@ -49,10 +49,7 @@ Quick fix for AirMate with an empty page.
 
 BIGCHAIN_URL = `http://<name_of_your_bigchain_db_container>:9984`
 
-The same name as in step 6
-In my case 
-
-BIGCHAIN_URL=http://bigchaindb_bigchaindb_1:9984
+BIGCHAIN_URL = `http://bigchaindb_bigchaindb_1:9984`
 
 # User stories
 | User story ID          | User story           | Issue link  |
