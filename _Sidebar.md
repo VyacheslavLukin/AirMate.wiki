@@ -1,0 +1,6 @@
+* [Home](https://github.com/VyacheslavLukin/AirMate/wiki)
+* [Technology and Framework](https://github.com/VyacheslavLukin/AirMate/wiki/Technology-and-Framework)
+* [Project Management](https://github.com/VyacheslavLukin/AirMate/wiki/Project-Management)
+* [Architecture](https://github.com/VyacheslavLukin/AirMate/wiki/Architecture)
+* [Meeting Notes](https://github.com/VyacheslavLukin/AirMate/wiki/Meeting-Notes)
+* [Problems and Solutions](https://github.com/VyacheslavLukin/AirMate/wiki/Problems-and-Solutions)
