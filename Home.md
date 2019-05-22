@@ -18,28 +18,6 @@ Our goal is to provide hyperlocal open source air quality data and information b
  - **business manager**: want to use air quality data in their companies, guarantee the trust. 
  - **government ecology service employee**: government use our system for preparing reports, government provide reports ecology manually, but using this platform they can use the shared data and minimize efforts.
 
-# Technology and Framework
-Comparison - [Vue.js vs Plotly Dash vs React](https://docs.google.com/document/d/1FVf5G68hp7ZIF5s7R_HsXwJTyoEuDDk5Hr8DJlm0mmQ/edit)
-
-React
-
-# Architecture
-Write something here.
-
-# Project Management
-
-1. **Product Owner** - Vyacheslav Lukin
-2. **Product/Project Manager** - Ezio Thapaliya
-3. **Developers** 
-- Frontend - Evgenia Kivotova, Rishat Rizvanov, Yaroslav Yudinskikh (Not Strictly)
-- Backend - Dinar Salakhutdinov 
-
-
-# Meeting Notes
-
-- First Meeting - 17th May Physically at 16:00
-- Second Meeting - 20 May Remote at 13:00
-- Third Meeting - 21 May at 16:00
 
 # User stories
 | User story ID          | User story           | Issue link  |
