@@ -31,3 +31,8 @@ Our goal is to provide hyperlocal open source air quality data and information b
 | AUS-7 | As a volunteer I want to have ability to get information from the map about sensors data value according its GPS position to plan ahead where I will install new sensors. | Link |
 
 # BDD Scripts for User Stories
+
+## US-1
+- Given: I am a citizen and I am on the quality check page.
+- When: I click the "check data" button  and the "filter" button. 
+- Then: I want to see all the data available and it should filter based on the given tag.
