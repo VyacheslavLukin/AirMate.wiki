@@ -13,4 +13,4 @@ Developers will follow and answer the following questions:
 
 Here you can see the complete table - [Scrum Meetings Table](https://docs.google.com/document/d/1sVqbkCYDjK_tCnGWUPBsfh5JHxndvHMfERjFu_emEWs/edit)
 
-Every meeting is destined to be held for 30 minutes (more or less depending on the subject matter and discussion)
+Every meeting is destined to be held for **30 minutes** (more or less depending on the subject matter and discussion)
