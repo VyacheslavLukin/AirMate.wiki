@@ -3,4 +3,4 @@
 - Third Meeting - 21 May Remotely at 16:00
 - Fourth Meeting - 21 May Remotely at 19:00
 - Fifth Meeting - 24th May Remotely at 19:00
-- Fifth Meeting - End of the sprint meeting physically at 20:30
+- Sixth Meeting - End of the sprint meeting physically at 20:30
