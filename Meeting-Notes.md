@@ -1,3 +1,6 @@
 - First Meeting - 17th May Physically at 16:00
-- Second Meeting - 20 May Remote at 13:00
-- Third Meeting - 21 May at 16:00
+- Second Meeting - 20 May Remotely at 13:00
+- Third Meeting - 21 May Remotely at 16:00
+- Fourth Meeting - 21 May Remotely at 19:00
+- Fifth Meeting - 24th May Remotely at 19:00
+- Fifth Meeting - End of the sprint meeting physically at 20:30
