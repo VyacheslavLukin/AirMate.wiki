@@ -29,3 +29,5 @@ Our goal is to provide hyperlocal open source air quality data and information b
 | AUS-5 |As a [data sharing] volunteer I want to have a personal page where I can see my sensors and statistics on them. | Link |
 | AUS-6 | As a volunteer I want to have ability to register in the system to get access to personal page. | Link |
 | AUS-7 | As a volunteer I want to have ability to get information from the map about sensors data value according its GPS position to plan ahead where I will install new sensors. | Link |
+
+# BDD Scripts for User Stories
