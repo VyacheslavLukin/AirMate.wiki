@@ -34,5 +34,10 @@ Our goal is to provide hyperlocal open source air quality data and information b
 
 ## US-1
 - Given: I am a citizen and I am on the quality check page.
-- When: I click the "check data" button  and the "filter" button. 
-- Then: I want to see all the data available and it should filter based on the given tag.
+- When: I click the "check data" button.  and the "filter" button. 
+- Then: I want to see all the data available. and it should filter based on the given tag.
+
+## US-2
+- Given: I am a citizen and I am on the quality check page.
+- When: I click the "filter" button.
+- Then: I want to see all the filtered data based on the given tag. 
