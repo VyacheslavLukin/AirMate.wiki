@@ -41,3 +41,8 @@ Our goal is to provide hyperlocal open source air quality data and information b
 - Given: I am a citizen and I am on the quality check page.
 - When: I click the "filter" button.
 - Then: I want to see all the filtered data based on the given tag. 
+
+## US-3
+- Given: I am a citizen and I am on the quality check page.
+- When: I go to my location.
+- Then: I want to see AQI and a number that describes me the current situation.
