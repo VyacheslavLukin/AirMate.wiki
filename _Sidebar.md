@@ -4,3 +4,4 @@
 * [Architecture](https://github.com/VyacheslavLukin/AirMate/wiki/Architecture)
 * [Meeting Notes](https://github.com/VyacheslavLukin/AirMate/wiki/Meeting-Notes)
 * [Problems and Solutions](https://github.com/VyacheslavLukin/AirMate/wiki/Problems-and-Solutions)
+* [Technical Notes](https://github.com/VyacheslavLukin/AirMate/wiki/Technical-Notes)
