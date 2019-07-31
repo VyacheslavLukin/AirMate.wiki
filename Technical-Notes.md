@@ -1,4 +1,4 @@
-## Front end technical debt analysis and refactor
+## 30.06.19 Front end technical debt analysis and refactoring
 Refactored:  
 * Deleted unnecessary comments  
 * Deleted CommonCharts.js file because it wasn't used. Previously, Ilya Mazan wanted to use it to show some kind of chart for all points on the map.
